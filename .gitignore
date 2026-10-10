@@ -1,0 +1,21 @@
+# Данные и результаты (большие файлы)
+**/data/
+**/results/*.txt
+
+# Исполняемые файлы и артефакты сборки
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.out
+build/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Прочее
+*.log
