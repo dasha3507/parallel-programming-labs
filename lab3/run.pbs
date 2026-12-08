@@ -1,0 +1,10 @@
+#!/bin/bash
+#PBS -N matmul_lab3
+#PBS -l walltime=00:10:00
+#PBS -l nodes=1:ppn=4
+#PBS -j oe
+
+cd $PBS_O_WORKDIR
+module load impi
+
+mpirun -np 4 ./matmul_mpi 400
